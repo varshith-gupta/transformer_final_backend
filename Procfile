@@ -1,0 +1,1 @@
+web: gunicorn transformer_final_flask_api:app
